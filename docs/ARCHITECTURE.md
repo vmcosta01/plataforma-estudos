@@ -77,7 +77,8 @@ erDiagram
 | `topico` | id, disciplina_id, nome, ordem, fonte (anexo IV) |
 | `matricula` | id, usuario_id, concurso_id, polo, horas_semana (json), horarios, limite_extra_dia |
 | `bloco_plano` | id, matricula_id, data, topico_id, tipo (teoria/questoes/revisao), minutos, status (previsto/feito/perdido/compensado) |
-| `questao` | id, topico_id, enunciado, alternativas (json), gabarito, comentario, origem (gerada/real), status (rascunho/revisada/publicada/suspensa), revisor_id |
+| `questao` | id, topico_id, enunciado, alternativas (json), origem (gerada/real), fonte, fonte_versao_em, banca, ano, orgao, cargo, status (rascunho/revisada/publicada/suspensa), autor_id, revisor_id, revisada_em |
+| `questao_gabarito` | questao_id, gabarito, comentario, trecho_fonte; o aluno só lê depois de responder (SPEC 1.8) |
 | `sessao` / `resposta` | progresso da sessão guiada e de cada questão |
 | `simulado` | id, matricula_id, nota_gerais, nota_especificos, nota_final |
 | `notificacao` | id, matricula_id, tipo, agendada_para, enviada_em, lida_em |

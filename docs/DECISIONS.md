@@ -66,3 +66,9 @@
   - Canal de retirada: se alguma banca notificar, a questão sai do ar rápido.
   - Separação no banco: questões reais de provas anteriores ficam separadas das questões inéditas geradas pela nossa IA, para dar para retirar umas sem afetar as outras.
 - **Status:** aprovada pelo dono.
+
+## ADR-12 · 22/12/2026 · Gabarito separado, correção no banco e revisão registrada
+- **Decisão:** gabarito, comentário e trecho da fonte ficam em `questao_gabarito`, liberados ao aluno só depois da resposta. O banco corrige a resposta e registra quem publicou e quando. Questão só é publicada com fonte e versão da fonte. O registro de autor e revisor guarda só o identificador, sem depender da conta.
+- **Motivo:** a auditoria de 21/12/2026 mostrou que o aluno lia o gabarito, gravava a própria nota e que a regra "quem escreve não aprova" não era aplicada pelo banco.
+- **Alternativas:** corrigir só em Edge Function (ainda não existe, e o banco continuaria aberto); esconder colunas em vez de separar a tabela (complica a leitura pelo revisor, que usa o mesmo tipo de acesso).
+- **Status:** escopo aprovado pelo dono em 22/12/2026; aplicação no Supabase aguarda autorização. Detalhe em SPEC 1.8.

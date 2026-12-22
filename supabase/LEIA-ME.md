@@ -4,8 +4,10 @@
 | --- | --- |
 | `migrations/20261119000001_esquema_inicial.sql` | Tabelas, tipos, índices, trigger de perfil (SPEC 1.3) |
 | `migrations/20261119000002_rls.sql` | Regras de acesso por papel (SPEC 1.4) |
+| `migrations/20261119000003_endurecer_seguranca.sql` | Funções fora da API, índices e políticas por ação (ADR-9) |
+| `migrations/20261222000001_seguranca_questoes_e_notas.sql` | Gabarito separado, correção e nota protegidas, revisão registrada (SPEC 1.8). **Ainda não aplicada na nuvem** |
 | `seed.sql` | Edital Banestes — **gerado** por `pnpm seed:gerar`, não editar à mão (SPEC 1.6) |
-| `tests/rls_test.sql` | Testes de acesso (aluno A × B, questões, papel) |
+| `tests/rls_test.sql` | Testes de acesso (aluno A × B em cada tabela, questões, gabarito, notas, exclusão de conta) |
 | `tests/stub_auth_supabase.sql` | Simulação mínima do Supabase para testar em Postgres puro |
 
 ## Como testar
