@@ -6,8 +6,8 @@
 
 | Papel | Pode | Não pode |
 | --- | --- | --- |
-| `aluno` | Ler e editar só a própria matrícula, plano, sessões, respostas, simulados, preferências e dispositivos; ler concursos, disciplinas, tópicos e questões `publicada` | Ver dados de outros alunos; ver questões em rascunho; alterar edital |
-| `revisor` | Tudo do aluno + criar/editar/revisar questões e marcar `publicada` ou `suspensa` | Alterar edital, pesos e fórmula; ver dados pessoais de alunos |
+| `aluno` | Ler e editar só a própria matrícula, plano, sessões, respostas, simulados, preferências e dispositivos; ler concursos, disciplinas, tópicos e questões `publicada`; ler o gabarito depois de responder | Ver dados de outros alunos; ver questões em rascunho; ver gabarito antes de responder; gravar correção ou nota; alterar edital |
+| `revisor` | Tudo do aluno + criar/editar/revisar questões e marcar `publicada` ou `suspensa` | Publicar questão que ele mesmo escreveu; alterar edital, pesos e fórmula; ver dados pessoais de alunos |
 | `admin` | Gerir concursos, edital, flags, papéis; ver métricas agregadas | Ler conteúdo das conversas de alunos sem motivo registrado |
 
 Regras: Row Level Security em todas as tabelas com dados de usuário; regras de negócio em Edge Functions com verificação de papel; nunca confiar em papel enviado pelo app.

@@ -1,6 +1,6 @@
 # MEMORY — Estado do projeto
 
-> Conceito #7. Atualizado a cada sessão. Última atualização: 19/11/2026, 23h (Fase 1: Supabase em nuvem, edital oficial).
+> Conceito #7. Atualizado a cada sessão. Última atualização: 22/12/2026 (SPEC 1.8: segurança do banco).
 
 ## Decisions
 - [18/11/2026] Piloto = Banestes Técnico Bancário, prova 24/01/2027 (ADR-0).
@@ -9,11 +9,12 @@
 - [19/11/2026] Dono ordenou seguir; Fase 1 iniciada com stack provisória (ADR-6).
 - [19/11/2026] Edital com fonte única em `packages/core`; seed gerado (ADR-7).
 - [19/11/2026] Arredondamento pelo item 14.2 (ADR-8); Supabase `plataforma-estudos`, ref `syaijialseosppxhgfqp`, São Paulo (ADR-9); login e-mail + Google (ADR-10).
+- [22/12/2026] Gabarito separado, correção no banco e revisão registrada (ADR-12).
 
 ## Current State
-- Funcionando localmente (com prova em `docs/provas/2026-11-19-fase1-fundacao.md`): monorepo, núcleo `@plataforma/core` (edital + nota, 23 testes), migrações com RLS testada, seed idempotente do edital, conferência automática, workflow de CI.
-- Supabase em nuvem com migrações 1–3 e seed (106 tópicos), RLS testada, Security Advisor limpo.
-- Repositório privado github.com/vmcosta01/plataforma-estudos; PR #1 (branch feat/fase1-fundacao) aberto; CI bloqueado por cobrança da conta GitHub.
+- Funcionando localmente (com prova em `docs/provas/2026-11-19-fase1-fundacao.md`): monorepo, núcleo `@plataforma/core` (edital + nota, 32 testes), migrações com RLS testada, seed idempotente do edital, conferência automática, workflow de CI.
+- Supabase em nuvem com migrações 1–3 e seed (106 tópicos); projeto **pausado** em 21/12/2026. Migração 4 (SPEC 1.8) testada só fora da nuvem.
+- Repositório **público** github.com/vmcosta01/plataforma-estudos (conferido em 21/12/2026); PRs #1 a #3 mesclados; CI funcionando.
 - Não existe ainda: apps Expo/Next, Google OAuth configurado.
 - Artefatos online: especificação (https://claude.ai/artifact/MzMJUvh5BgrAyDGoJpz2XF), planilha de concursos (https://claude.ai/artifact/54xPhtR9V2KXUs1jnkDmRT), telas (https://claude.ai/artifact/LRzVsubmL8kPLPXTaa5Dwh).
 
@@ -22,7 +23,7 @@
 - GAP no APP_FLOW: T8 sem questões publicadas para o tópico.
 - Personas do PRD são hipotéticas; faltam entrevistas.
 - Admin não altera `perfil.papel` pelo cliente (só pelo painel/service_role) — intencional, revisar se precisar de tela de admin.
-- Nenhuma auditoria independente (juiz ≠ gerador) feita ainda.
+- Simulado ainda não tem entrega nem nota pelo servidor (Fase 5); até lá o aluno só cria e responde.
 
 ## Lessons Learned
 - Pasta do computador precisa estar conectada à conversa específica, não só ao projeto.
